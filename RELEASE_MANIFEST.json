@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "fm_adamatcher_model.pth",
+      "run": "fm_adamatcher",
+      "sha256": "283ab4d6a996fe133965a811a6512ae50426637625d556570351d1f9dbafa12a",
+      "mb": 3.4
+    }
+  ]
+}
